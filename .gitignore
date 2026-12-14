@@ -1,0 +1,43 @@
+﻿# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Tool caches
+.ruff_cache/
+.pytest_cache/
+.cache/
+
+# Competition data
+dataset/
+data/
+media/
+*.db
+*.sqlite
+*.sqlite3
+
+# AI execution and recovery
+evaluation/traces/
+agent-trace/
+ai_state.json
+*recovery*.json
+*.log
+
+# Submission artifacts
+*.zip
+output.csv
+log.txt
+
+# IDE settings
+.vscode/
+.idea/
